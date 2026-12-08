@@ -515,3 +515,105 @@ if rom.mods['JarlUlsfark-UnderworldRites'] then
         },
     })
 end
+
+if rom.mods['SwornStuff-MonkSkelly'] then
+    table.insert(mod.BiomeDisplayOrder, "Wirral")
+    table.insert(mod.BiomeDisplayOrder, "Cornwall")
+    table.insert(mod.BiomeDisplayOrder, "DeepHarbor")
+    table.insert(mod.BiomeDisplayOrder, "Camelot")
+
+    OverwriteTableKeys(mod.EnemyDisplayOrder,{
+		Wirral = {
+            regular = {
+                "Sworn_AxeThrower",
+		        "Sworn_Boar",
+                "Sworn_HammerMob",
+                "Sworn_Mortoad",
+				"Sworn_Snake",
+            },
+            elite = {
+                "Sworn_MajorAxeThrower",
+                "Sworn_MajorBoar",
+                "Sworn_MajorHammerMob",
+                "Sworn_MajorMortoad",
+            },
+            boss = {
+                
+            },
+            NPC = {
+
+            },
+        },
+
+        Cornwall  = {
+            regular = {
+                "Sworn_BombCaster",
+                "Sworn_GooMortar",
+                "Sworn_Mosquito",
+                "Sworn_Zombie",
+                "Sworn_Berserker",
+                "Sworn_ExplodingRat",
+                "Sworn_Scarecrow",
+                "Sworn_Pouncer",
+            },
+            elite = {
+                "Sworn_MajorBombCaster",
+                "Sworn_MajorGooMortar",
+                "Sworn_MajorMosquito",
+                "Sworn_MajorZombie",
+                "Sworn_MajorBerserker",
+                "Sworn_ShielderScarecrow",
+            },
+            boss = {
+                
+            },
+            NPC = {
+
+            },
+        },
+
+        DeepHarbor = {
+            regular = {
+                "Sworn_Abomination",
+                "Sworn_BeamShooter",
+                "Sworn_OceanBiter",
+                "Sworn_WaveWaller",
+                "Sworn_SwooperGull",
+                "Sworn_HarpoonShooter",
+                "Sworn_InkSpitter",
+                "Sworn_IslandMortar",
+                "Sworn_IslandSwarmer",
+            },
+            elite = {
+                "Sworn_MajorAbomination",
+                "Sworn_MajorBeamShooter",
+                "Sworn_MajorOceanBiter",
+                "Sworn_MajorWaveWaller",
+
+            },
+            boss = {
+                
+            },
+            NPC = {
+
+            },
+        },
+        Camelot = {
+            regular = {
+                "Sworn_SwordKnight",
+                "Sworn_HammerKnight",
+                "Sworn_BowKnight",
+                "Sworn_MageKnight",
+            },
+            elite = {
+                
+            },
+            boss = {
+                
+            },
+            NPC = {
+
+            },
+        },
+    })
+end

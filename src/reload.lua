@@ -67,6 +67,14 @@ function mod.SummonEnemy( functionArgs, triggerArgs)
 		LoadPackages({ Name = "TartarusModsNikkelMHadesBiomes", IgnoreAssert = true })
 		LoadPackages({ Name = "AsphodelModsNikkelMHadesBiomes", IgnoreAssert = true })
 		LoadPackages({ Name = "BiomeB", IgnoreAssert = true })
+	elseif biome == "Wirral" then
+		LoadPackages({ Name = "JarlUlsfark-SWORNConstructs_BiomeWirralForest", IgnoreAssert = true })
+	elseif biome == "Cornwall" then
+		LoadPackages({ Name = "JarlUlsfark-SWORNConstructs_BiomeCornwallTownship", IgnoreAssert = true })
+	elseif biome == "DeepHarbor" then
+		LoadPackages({ Name = "JarlUlsfark-SWORNConstructs_BiomeDeepHarbor", IgnoreAssert = true })
+	elseif biome == "Camelot" then
+		LoadPackages({ Name = "JarlUlsfark-SWORNConstructs_BiomeCamelot", IgnoreAssert = true })
 	end
 
 	if functionArgs.type == "NPC" then
